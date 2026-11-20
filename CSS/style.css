@@ -1,0 +1,257 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600&display=swap");
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 62.5%;
+    scroll-behavior: smooth;
+}
+
+body {
+    min-height: 100vh;
+    overflow-x: hidden;
+    background: #ade0f5;
+    color: #333;
+    font-family: "Poppins", sans-serif;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 100;
+    display: flex;
+    width: 100%;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1.6rem 9%;
+    background: rgba(173, 224, 245, 0.95);
+    backdrop-filter: blur(10px);
+}
+
+.logo {
+    color: #081430;
+    font-size: 3rem;
+    font-weight: 800;
+    transition: transform 0.3s ease;
+}
+
+.logo:hover {
+    transform: scale(1.05);
+}
+
+.nav {
+    display: flex;
+    align-items: center;
+    gap: 3.2rem;
+}
+
+.nav a {
+    border-bottom: 3px solid transparent;
+    color: #021e22;
+    font-size: 1.8rem;
+    font-weight: 500;
+    transition: color 0.3s ease, border-color 0.3s ease;
+}
+
+.nav a:hover,
+.nav a:focus-visible,
+.nav a.active {
+    border-bottom-color: #0f172a;
+    color: #0f172a;
+}
+
+section {
+    min-height: 100vh;
+    padding: 10rem 9% 6rem;
+}
+
+.home {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8rem;
+}
+
+.home-image {
+    flex: 0 0 auto;
+}
+
+.home-image img {
+    display: block;
+    width: min(32vw, 38rem);
+    aspect-ratio: 1;
+    border-radius: 50%;
+    box-shadow: 0 1.2rem 3.5rem rgba(15, 23, 42, 0.25);
+    object-fit: cover;
+    transition: transform 0.2s ease;
+}
+
+.home-image img:hover {
+    transform: scale(1.02);
+}
+
+.home-content {
+    max-width: 62rem;
+}
+
+.home-content h1 {
+    margin-bottom: 1.2rem;
+    font-size: 6rem;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.home-content h1 span {
+    color: #0f172a;
+}
+
+.typing-text {
+    min-height: 1.35em;
+    margin-bottom: 2rem;
+    font-size: 2.4rem;
+    font-weight: 600;
+}
+
+.home-content p {
+    margin-bottom: 2.4rem;
+    font-size: 1.8rem;
+    font-weight: 400;
+    line-height: 1.8;
+}
+
+.social-icons {
+    display: flex;
+    gap: 1.6rem;
+    margin-bottom: 2.4rem;
+}
+
+.social-icons a {
+    display: inline-flex;
+    width: 4.2rem;
+    height: 4.2rem;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid #0f172a;
+    border-radius: 50%;
+    color: #0f172a;
+    font-size: 1.8rem;
+    transition: color 0.3s ease, background 0.3s ease, transform 0.3s ease;
+}
+
+.social-icons a:hover,
+.social-icons a:focus-visible {
+    background: #0f172a;
+    color: #fff;
+    transform: translateY(-4px);
+}
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 4.8rem;
+    padding: 1.1rem 2.4rem;
+    border: 2px solid #0f172a;
+    border-radius: 99px;
+    background: #0f172a;
+    color: #fff;
+    font-size: 1.6rem;
+    font-weight: 600;
+    transition: background 0.3s ease, color 0.3s ease, transform 0.3s ease;
+}
+
+.btn:hover,
+.btn:focus-visible {
+    background: transparent;
+    color: #0f172a;
+    transform: translateY(-2px);
+}
+
+@media (max-width: 995px) {
+    .header {
+        padding: 1.2rem 5%;
+    }
+
+    .nav {
+        gap: 1.8rem;
+    }
+
+    .nav a {
+        font-size: 1.6rem;
+    }
+
+    .home {
+        gap: 4rem;
+    }
+
+    .home-content h1 {
+        font-size: 4.8rem;
+    }
+}
+
+@media (max-width: 760px) {
+    html {
+        font-size: 56.25%;
+    }
+
+    .header {
+        align-items: flex-start;
+        gap: 1.5rem;
+    }
+
+    .logo {
+        font-size: 2.4rem;
+    }
+
+    .nav {
+        flex-wrap: wrap;
+        justify-content: flex-end;
+        gap: 0.8rem 1.2rem;
+    }
+
+    section {
+        padding: 12rem 5% 6rem;
+    }
+
+    .home {
+        flex-direction: column;
+        gap: 4rem;
+        text-align: center;
+    }
+
+    .home-image img {
+        width: min(65vw, 30rem);
+    }
+
+    .home-content h1 {
+        font-size: 4.2rem;
+    }
+
+    .home-content p {
+        font-size: 1.7rem;
+    }
+
+    .social-icons {
+        justify-content: center;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    * {
+        transition-duration: 0.01ms !important;
+    }
+}
